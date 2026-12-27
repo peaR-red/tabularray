@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1776494030630,
-  "repoUrl": "https://github.com/TeXackers/tabularray",
+  "lastUpdate": 1798359457881,
+  "repoUrl": "https://github.com/peaR-red/tabularray",
   "entries": {
     "Tabularray Benchmark in TeX Live 2025": [
       {
@@ -168,6 +168,48 @@ window.BENCHMARK_DATA = {
             "value": 0.95654736823231,
             "unit": "ratio",
             "extra": "current time : previous time = 1.6280250549316 : 1.7019805908203"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ihaugewuid@p.monash.edu",
+            "name": "Leothelion",
+            "username": "ponte-vecchio"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "547e4c2b0cf754b7915da830c120eb39fbf51e1b",
+          "message": "Merge pull request #684 from TeXackers/dev-version\n\n2026A",
+          "timestamp": "2026-12-26T02:01:11+11:00",
+          "tree_id": "e8a733e9d4d967813d0c665122961135635d9976",
+          "url": "https://github.com/peaR-red/tabularray/commit/547e4c2b0cf754b7915da830c120eb39fbf51e1b"
+        },
+        "date": 1798359456976,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "compile tabularray with pdflatex",
+            "value": 1.3772090791732,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.0621643066406 : 0.77124404907227"
+          },
+          {
+            "name": "compile tabularray with xelatex",
+            "value": 1.3108963756401,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.073299407959 : 0.81875228881836"
+          },
+          {
+            "name": "compile tabularray with lualatex",
+            "value": 1.2336155830468,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.4466361999512 : 1.172679901123"
           }
         ]
       }
