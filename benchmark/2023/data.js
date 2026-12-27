@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1776494101554,
-  "repoUrl": "https://github.com/TeXackers/tabularray",
+  "lastUpdate": 1798358546632,
+  "repoUrl": "https://github.com/peaR-red/tabularray",
   "entries": {
     "Tabularray Benchmark in TeX Live 2023": [
       {
@@ -7308,6 +7308,48 @@ window.BENCHMARK_DATA = {
             "value": 0.26833034376907,
             "unit": "ratio",
             "extra": "current time : previous time = 1.4391822814941 : 5.3634719848633"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ihaugewuid@p.monash.edu",
+            "name": "Leothelion",
+            "username": "ponte-vecchio"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "547e4c2b0cf754b7915da830c120eb39fbf51e1b",
+          "message": "Merge pull request #684 from TeXackers/dev-version\n\n2026A",
+          "timestamp": "2026-12-26T02:01:11+11:00",
+          "tree_id": "e8a733e9d4d967813d0c665122961135635d9976",
+          "url": "https://github.com/peaR-red/tabularray/commit/547e4c2b0cf754b7915da830c120eb39fbf51e1b"
+        },
+        "date": 1798358545860,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "compile tabularray with pdflatex",
+            "value": 0.2813211889683,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.0966873168945 : 3.8983459472656"
+          },
+          {
+            "name": "compile tabularray with xelatex",
+            "value": 0.29083396891621,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.0982437133789 : 3.7761878967285"
+          },
+          {
+            "name": "compile tabularray with lualatex",
+            "value": 0.3570784490532,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.5680236816406 : 4.3912582397461"
           }
         ]
       }
