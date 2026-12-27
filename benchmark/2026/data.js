@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1776493967638,
-  "repoUrl": "https://github.com/TeXackers/tabularray",
+  "lastUpdate": 1798358478285,
+  "repoUrl": "https://github.com/peaR-red/tabularray",
   "entries": {
     "Tabularray Benchmark in TeX Live 2026": [
       {
@@ -168,6 +168,48 @@ window.BENCHMARK_DATA = {
             "value": 0.99043482531143,
             "unit": "ratio",
             "extra": "current time : previous time = 1.3848571777344 : 1.3982315063477"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ihaugewuid@p.monash.edu",
+            "name": "Leothelion",
+            "username": "ponte-vecchio"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "547e4c2b0cf754b7915da830c120eb39fbf51e1b",
+          "message": "Merge pull request #684 from TeXackers/dev-version\n\n2026A",
+          "timestamp": "2026-12-26T02:01:11+11:00",
+          "tree_id": "e8a733e9d4d967813d0c665122961135635d9976",
+          "url": "https://github.com/peaR-red/tabularray/commit/547e4c2b0cf754b7915da830c120eb39fbf51e1b"
+        },
+        "date": 1798358477843,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "compile tabularray with pdflatex",
+            "value": 1.2985313314355,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.0283622741699 : 0.79194259643555"
+          },
+          {
+            "name": "compile tabularray with xelatex",
+            "value": 1.2805603886781,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.0275688171387 : 0.80243682861328"
+          },
+          {
+            "name": "compile tabularray with lualatex",
+            "value": 1.2373223294963,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.4950065612793 : 1.2082595825195"
           }
         ]
       }
