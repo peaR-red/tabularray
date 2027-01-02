@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798804578149,
+  "lastUpdate": 1798870444410,
   "repoUrl": "https://github.com/peaR-red/tabularray",
   "entries": {
     "Tabularray Benchmark in TeX Live 2026": [
@@ -252,6 +252,48 @@ window.BENCHMARK_DATA = {
             "value": 0.99087479161183,
             "unit": "ratio",
             "extra": "current time : previous time = 1.5077781677246 : 1.5216636657715"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "pearatlatex@gmail.com",
+            "name": "peaR-red",
+            "username": "peaR-red"
+          },
+          "committer": {
+            "email": "pearatlatex@gmail.com",
+            "name": "peaR-red",
+            "username": "peaR-red"
+          },
+          "distinct": true,
+          "id": "696cde8edeac66d42f8e0173da3b2363b4fbccd5",
+          "message": "Address #623 and #450",
+          "timestamp": "2027-01-02T14:12:24+08:00",
+          "tree_id": "1c8953c589f7ef3831738b3996737785ea2e80fa",
+          "url": "https://github.com/peaR-red/tabularray/commit/696cde8edeac66d42f8e0173da3b2363b4fbccd5"
+        },
+        "date": 1798870441252,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "compile tabularray with pdflatex",
+            "value": 0.96155326107869,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.0295219421387 : 1.070686340332"
+          },
+          {
+            "name": "compile tabularray with xelatex",
+            "value": 1.0031074996042,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.0392951965332 : 1.036075592041"
+          },
+          {
+            "name": "compile tabularray with lualatex",
+            "value": 1.0040492170587,
+            "unit": "ratio",
+            "extra": "current time : previous time = 1.5162734985352 : 1.5101585388184"
           }
         ]
       }
